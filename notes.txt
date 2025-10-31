@@ -1,0 +1,6 @@
+// to view service running on port
+sudo lsof -nP -iTCP:<PORT> | grep LISTEN
+
+// To kill service at specific PID
+sudo kill <PID>
+
